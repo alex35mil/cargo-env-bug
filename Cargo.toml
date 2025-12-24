@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["cli", "worker"]
+
+[workspace.dependencies]
+ring = "0.17"
